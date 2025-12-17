@@ -1,0 +1,185 @@
+.container {
+  /* display: flex; */
+  /* width: 100%; */
+  /* padding: 0; */
+  background-color: white;
+  /* height: 100%; */
+  /* margin: 10px; */
+  /* padding-left: 20px; */
+  color: white;
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+h2 {
+  color: rgb(15, 15, 15);
+}
+
+html, body {
+  overflow-x: hidden;
+}
+.row{
+    margin-left: 0;
+  margin-right: 0;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.seocndPart {
+  display: flex;
+  gap: 40px;
+  /* width: 80%; */
+  /* padding: 20px; */
+  /* margin: 40px; */
+}
+
+.secOne {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+  gap: 40px;
+  justify-content: space-around;
+
+}
+
+.table {
+  /* width: 100%; */
+  border-collapse: collapse;
+  border: none;
+  /* padding: 20px; */
+}
+
+.table th,
+.table td {
+  border: 1px solid #f1e0e0;
+  padding: 8px;
+  text-align: left;
+  border: none;
+}
+
+table,
+th,
+td {
+  border: none;
+  /* Removes any border */
+}
+
+
+.table th {
+  background-color: #dae0e6;
+  color: rgb(12, 12, 12);
+}
+
+.sidebar-icon {
+  font-size: 24px;
+  color: #434443;
+  cursor: pointer;
+}
+
+.btn btn-primary btn-sm {
+  background-color: blue;
+}
+
+tr {
+  border-bottom: 1px solid #ccc;
+  /* horizontal border between rows */
+  border-left: 1px solid #ccc;
+  border-right: 1px solid #ccc;
+  border-top: 1px solid #ccc;
+}
+
+
+.table-container {
+  /* width: 100%; */
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #ccc;
+  /* horizontal border between rows */
+
+}
+
+
+.main2 {
+  display: flex;
+  flex-direction: column;
+  /* width: 90%; */
+  flex: 1;
+  width: 100%;
+  /* align-items: center; */
+  /* margin: auto; */
+  padding-left:0%;
+  /* padding: 20%; */
+}
+
+.row {
+  margin: 0 !important;
+}
+
+.add-btn {
+  color: white;
+  background-color: #2563EB;
+  /* Professional blue */
+  height: 5vh;
+  width: auto;
+  font-weight: 500;
+  border-radius: 5px;
+}
+
+.btnsmall {
+  /* color: rgb(152, 152, 233); */
+  display: flex;
+  gap: 20px;
+  border-radius: 5px;
+}
+
+.btnsmall .btn-outline-danger {
+  color: #ff4d4d !important;
+  border-color: #ff4d4d !important;
+  border-radius: 5px;
+  /* Slightly rounded corners */
+
+}
+
+.btnsmall .btn-outline-danger:hover {
+  background-color: red;
+  color: white !important;
+  border-color: #ff4d4d !important;
+}
+
+.btnsmall .btn-primary {
+  background-color: #2563EB;
+  /* Professional blue */
+  border-color: #1D4ED8;
+  /* Slightly darker border */
+  color: white;
+  /* Text color */
+  font-weight: 500;
+  padding: 5px 12px;
+  /* Smaller padding for compact table */
+  transition: all 0.3s ease;
+  border-radius: 5px;
+  /* Slightly rounded corners */
+}
+
+.btnsmall .btn-primary:hover {
+  background-color: #1D4ED8;
+  /* Darker on hover */
+  border-color: #1E40AF;
+  color: white;
+}
+
+.row {
+  margin-left: -0.75rem;
+  margin-right: -0.75rem;
+}
+
+.content-wrapper {
+  overflow-y: auto;
+}

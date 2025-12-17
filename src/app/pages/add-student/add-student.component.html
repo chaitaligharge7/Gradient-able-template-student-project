@@ -1,0 +1,46 @@
+<div class="container">
+  <form [formGroup]="formvalue" (ngSubmit)="saveStudent()">
+    <h2>Add Student Details</h2>
+    <div class="inputfields">
+      <label><b>Name:</b></label>
+      <input type="text" class="form-control" placeholder="Enter Student Name" formControlName="Name" />
+
+      <div *ngIf="formvalue.get('Name')?.touched && formvalue.get('Name')?.invalid" class="error">
+        Name is required
+      </div>
+    </div>
+
+    <div class="inputfields">
+      <label><b>Student Email:</b></label>
+      <input type="text" class="form-control" placeholder="Enter Email" formControlName="email" />
+
+      <div *ngIf="formvalue.get('email')?.touched && formvalue.get('email')?.invalid" class="error">
+        Email is required
+      </div>
+    </div>
+    <div class="inputfields">
+      <label><b>Student Age:</b></label>
+      <input type="text"  class="form-control" placeholder="Enter Student Name" formControlName="age" />
+
+      <div *ngIf="formvalue.get('age')?.touched && formvalue.get('age')?.invalid" class="error">
+        Age is required
+      </div>
+    </div>
+
+    <div class="inputfields">
+      <label><b>Student Course:</b></label>
+      <input type="text"   class="form-control" placeholder="Enter course Name" formControlName="course" />
+
+      <div
+        *ngIf="formvalue.get('course')?.touched && formvalue.get('course')?.invalid"
+        class="error"
+      >
+        Course is required
+      </div>
+    </div>
+    <div class="btn12">
+      <button class="btn btn-primary"  type="submit">Save</button>
+      <button type="button"  class="btn btn-primary" (click)="cancel()">Cancel</button>
+    </div>
+  </form>
+</div>

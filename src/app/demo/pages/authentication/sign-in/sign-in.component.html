@@ -1,0 +1,89 @@
+<div class="auth-wrapper">
+  <div class="auth-content">
+    <div class="card">
+      <div class="row align-items-center text-center">
+        <div class="col-md-12">
+          <div class="card-body">
+            <!-- <img src="assets/images/logo-dark.png" alt="logo" class="img-fluid mb-4" /> -->
+            <h4 class="mb-3 f-w-400">SignIn</h4>
+
+            <!-- FORM START -->
+            <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+              <div class="input-group mb-3">
+                <span class="input-group-text" id="basic-addon1"><i class="feather icon-mail"></i></span>
+                <!-- <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Email address"
+                  aria-label="Username"
+                  aria-describedby="basic-addon1"
+                /> -->
+
+                <input type="email" 
+                class="form-control" 
+                placeholder="Email address" 
+                formControlName="email" />
+
+              </div>
+
+              <small class="text-danger" *ngIf="submitted && f['email'].errors">
+                <span *ngIf="f['email'].errors['required']">Email is required</span>
+                <span *ngIf="f['email'].errors['email']">Invalid email format</span>
+              </small>
+
+             <!-- PASSWORD -->
+              <div class="input-group mb-4 mt-2">
+                <span class="input-group-text">
+                  <i class="feather icon-lock"></i>
+                </span>
+                <input
+                  type="password"
+                  class="form-control"
+                  placeholder="Password"
+                  formControlName="password"
+                />
+              </div>
+
+              <small class="text-danger" *ngIf="submitted && f['password'].errors">
+                Password is required
+              </small>
+
+              <!-- REMEMBER ME -->
+              <div class="form-group text-start mt-3">
+                <div class="checkbox checkbox-primary d-inline">
+                  <input type="checkbox" formControlName="remember" id="remember" />
+                  <label for="remember" class="cr">Save credentials</label>
+                </div>
+              </div>
+
+              <!-- ERROR MESSAGE -->
+              <div class="text-danger mt-2" *ngIf="errorMsg">
+                {{ errorMsg }}
+              </div>
+
+              <!-- BUTTON -->
+              <div class="d-grid mt-3">
+                <button class="btn btn-primary mb-4" type="submit">
+                  Sign In
+                </button>
+              </div>
+
+            </form>
+            <!-- FORM END -->
+
+            <p class="mb-2 text-muted">
+              Forgot password?
+              <a href="javascript:" class="f-w-400">Reset</a>
+            </p>
+
+            <p class="mb-0 text-muted">
+              Don’t have an account?
+              <a routerLink="/auth/signup" class="f-w-400">Signup</a>
+            </p>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

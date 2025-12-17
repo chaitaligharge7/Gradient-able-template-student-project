@@ -1,0 +1,56 @@
+<div class="container">
+  <!-- <div class="seocndPart"> -->
+
+  <div class="main2">
+    <div class="table-header">
+      <h2><b>Students</b></h2>
+      <button class="add-btn btn btn-primary" (click)="addStudent()">Add Student</button>
+    </div>
+    <div class="table-container">
+      <table class="table table-striped">
+        <thead>
+          <th>ID</th>
+          <th>Name</th>
+
+          <th>Email</th>
+          <th>Age</th>
+          <th>Course</th>
+          <th>Actions</th>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let obj1 of students">
+            <td>
+              {{ obj1.id }}
+            </td>
+
+            <td>
+              {{ obj1.Name }}
+            </td>
+
+            <td>
+              {{ obj1.email }}
+            </td>
+            <td>
+              {{ obj1.age }}
+            </td>
+
+            <td>
+              {{ obj1.course }}
+            </td>
+            <td class="btnsmall">
+              <button class="btn btn-primary btn-sm" (click)="EditStudent(obj1)">Edit</button>
+              <!-- <button class="btn btn-danger btn-sm">
+                                    Delete
+                                </button> -->
+              <button class="btn btn-outline-danger" (click)="deleteStudent(obj1)">Delete</button>
+              <!-- red outline, white background -->
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- </div> -->
+</div>

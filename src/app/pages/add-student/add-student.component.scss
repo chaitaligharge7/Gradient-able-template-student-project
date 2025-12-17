@@ -1,0 +1,49 @@
+.inputfields {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 10px;
+}
+
+.input {
+  height: 30%;
+}
+html,
+body {
+  overflow-x: hidden;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 10px;
+  height: 100vh;
+  /* justify-content:center; */
+  align-items: center;
+  /* align-content: center; */
+  /* margin-top: 10%; */
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.btn12 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* gap:30px; */
+}
+
+form {
+  display: block;
+}
+
+
+.form-check-input
+{
+
+}
